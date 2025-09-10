@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlobeTrek Travel</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">GlobeTrek</a>
+    <div class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Tours</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="text-white text-center py-5" style="background:url('https://source.unsplash.com/1200x600/?travel') no-repeat center/cover;">
+  <div class="container">
+    <h1 class="display-3">Explore the World</h1>
+    <p class="lead">Unforgettable journeys start here.</p>
+    <a href="#destinations" class="btn btn-primary btn-lg">Start Your Adventure</a>
+  </div>
+</header>
+
+<!-- Destinations -->
+<section id="destinations" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Top Destinations</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://source.unsplash.com/400x300/?paris" class="card-img-top" alt="Paris">
+          <div class="card-body">
+            <h5 class="card-title">Paris</h5>
+            <p class="card-text">City of lights, romance, and culture.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://source.unsplash.com/400x300/?bali" class="card-img-top" alt="Bali">
+          <div class="card-body">
+            <h5 class="card-title">Bali</h5>
+            <p class="card-text">Tropical paradise with beaches and temples.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="https://source.unsplash.com/400x300/?newyork" class="card-img-top" alt="New York">
+          <div class="card-body">
+            <h5 class="card-title">New York</h5>
+            <p class="card-text">The city that never sleeps.</p>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tours Accordion -->
+<section id="tours" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Tours</h2>
+    <div class="accordion" id="toursAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tour1">
+            European Adventure
+          </button>
+        </h2>
+        <div id="tour1" class="accordion-collapse collapse show" data-bs-parent="#toursAccordion">
+          <div class="accordion-body">
+            Visit top European cities in a 10-day tour. <a href="#">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour2">
+            Asian Explorer
+          </button>
+        </h2>
+        <div id="tour2" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+          <div class="accordion-body">
+            Discover Asia’s hidden gems. <a href="#">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour3">
+            African Safari
+          </button>
+        </h2>
+        <div id="tour3" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+          <div class="accordion-body">
+            Experience the wildlife of Africa. <a href="#">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form class="w-75 mx-auto">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name">
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Your Email">
+      </div>
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Destination of Interest">
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Inquiry</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <p>&copy; 2025 GlobeTrek Travel | Connect with us on 
+    <a href="#" class="text-white ms-2">Facebook</a> 
+    <a href="#" class="text-white ms-2">Instagram</a> 
+    <a href="#" class="text-white ms-2">Twitter</a>
+  </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
